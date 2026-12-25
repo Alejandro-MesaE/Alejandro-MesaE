@@ -8,11 +8,15 @@
 
 Ingeniero de sistemas con 2 años de experiencia. Construyo backends e integraciones de IA: agentes, RAG y APIs. En mis proyectos personales trabajo con Claude Code y desarrollo guiado por especificaciones: defino requisitos, arquitectura y criterios de aceptación antes de implementar.
 
+### Experiencia
+
+**NovaSec (2025 – actualidad):** agente de IA en producción para una plataforma GRC (Python, FastAPI, LangChain, Gemini). RAG con PostgreSQL y pgvector, respuestas en streaming y gobernanza de IA con auditoría, permisos, consumo y uso.
+
 ### Proyectos destacados
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| **Finanzas en pareja** | Presupuesto, deudas y ahorro para hogares de dos, también sin conexión | TypeScript, Hono, Cloudflare Workers, D1 |
+| **Organización Finanzas** | Finanzas del hogar: presupuesto, deudas y ahorro, también sin conexión | TypeScript, Hono, Cloudflare Workers, D1 |
 | **Simulador de eventos** | Rentabilidad, punto de equilibrio y cierre de eventos | TypeScript, Hono, Cloudflare Workers, D1 |
 
 El código de estos proyectos es privado. Puedo recorrerlo en una entrevista.
@@ -21,11 +25,15 @@ El código de estos proyectos es privado. Puedo recorrerlo en una entrevista.
 
 Systems engineer with 2 years of experience. I build backends and AI integrations: agents, RAG and APIs. In my personal projects I use Claude Code with spec-driven development: I define requirements, architecture and acceptance criteria before implementation.
 
+### Experience
+
+**NovaSec (2025 – present):** production AI agent for a GRC platform (Python, FastAPI, LangChain, Gemini). RAG with PostgreSQL and pgvector, streaming responses and AI governance with auditing, permissions, consumption and usage tracking.
+
 ### Featured projects
 
 | Project | What it solves | Stack |
 |---|---|---|
-| **Couple finances** | Budget, debts and savings for two-person households, works offline | TypeScript, Hono, Cloudflare Workers, D1 |
+| **Organización Finanzas** | Household finances: budget, debts and savings, works offline | TypeScript, Hono, Cloudflare Workers, D1 |
 | **Event simulator** | Event profitability, break-even point and closing | TypeScript, Hono, Cloudflare Workers, D1 |
 
 Source code is private. Happy to walk through it in an interview.
